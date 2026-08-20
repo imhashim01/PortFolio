@@ -11,7 +11,7 @@ export const profile = {
   instagram: "https://instagram.com/imhashim01",
   resumeUrl: "/resume.pdf",
   available: true, 
-  avatar: "https://res.cloudinary.com/osb9u3aw/image/upload/v1787222209/my_pic_a6zypf.jpg",
+  avatar: "https://res.cloudinary.com/osb9u3aw/image/upload/v1785844042/Gemini_Generated_Image_nz32j2nz32j2nz32_saslvx.png",
   avatarPosition: "center top",
 };
 
